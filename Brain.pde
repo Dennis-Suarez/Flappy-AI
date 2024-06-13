@@ -20,30 +20,13 @@ float tanh(float x){
   return (float)((((Math.pow(exp(1),2*x) -1)/(Math.pow(exp(1),2*x) +1))));
 }
 void setting(){
-  
-  
-  //topsIn = new float[4];
-  //botsIn = new float[4];
-  //nodes1 = new float[16];
-  //nodes2 = new float[4];
-  //nodes3 = new float[2];
-  //weights1= new float[144];
-  //weights2= new float[64];
-  //weights3= new float[8];
-  //weights4= new float[2];
-  
 
-  
-  inputs = new float[4];
-  //inputs[0] = distToPipe;
-  //inputs[1] = vertVel;
-  //inputs[2] = distTop;
-  //inputs[3] = distBot;
-  
+  inputs = new float[5];
+
   
   nodes1 = new float[8];
   nodes2 = new float[2];
-  weights1= new float[32];
+  weights1= new float[40];
   weights2= new float[16];
 
   
@@ -56,13 +39,6 @@ void Gen1(){
     weights2[i] =(float)random(-1,1);
   }
 }
-//  //for(int i = 0; i<weights3.length; i++){
-//  //  weights3[i] =(float)random(-1,1);
-//  //}  
-//  for(int i = 0; i<weights4.length; i++){
-//    weights4[i] =(float)random(-1,1);
-//  }
-//}
 
 void geneTransfer(Brain p1, Brain p2, float mRate){
   for(int i = 0; i<weights1.length; i++){
@@ -85,18 +61,7 @@ void geneTransfer(Brain p1, Brain p2, float mRate){
        weights2[i] =(float)random(-1,1);
     }
   }
-  //for(int i = 0; i<weights3.length; i++){
-  //  weights3[i] =(p1.weights3[i]+p2.weights3[i])/2;
-  //     if(random(0,100) <= mRate){
-  //       weights3[i] =(float)random(-1,1);
-  //  }
-  //}  
-  //for(int i = 0; i<weights4.length; i++){
-  //  weights4[i] = (p1.weights4[i]+p2.weights4[i])/2;
-  //     if(random(0,100) <= mRate){
-  //       weights4[i] =(float)random(-1,1);
-  //  }
-  //}
+
 }
 
 
