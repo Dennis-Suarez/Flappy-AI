@@ -28,7 +28,7 @@ public class Flappy{
     
   }
 
- //<>//
+
   
 
   void update(){
@@ -52,7 +52,9 @@ public class Flappy{
       vert = -12;
       jump = true;
     }
+    
     ypos += vert;
+    
          if(vert < 15){
         vert++; 
       }else{
